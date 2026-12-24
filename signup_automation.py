@@ -62,7 +62,7 @@ last_name_field = WebDriverWait(driver, 10).until(
 last_name_field.send_keys(last_name)
 
 # Generate email
-email = "prajitabhattarai+test@kcc.edu.np"
+email = "easytest930@gmail.com"
 
 # Enter email
 email_field = WebDriverWait(driver, 10).until(
